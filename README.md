@@ -2,7 +2,7 @@
 
 Training and inference code for our Track 2 system. For every clip it removes the noise events (breathing, horns, animals, alarms, music, machines, crying babies) from Vaani field recordings while preserving the speech, and transcribes the result with the mandated ASR, ARTPARK-IISc/SraVaani-1.0.
 
-**Final standing: 8th** (leaderboard name: **asymptoticchase**).
+**Final ranking: 5th place** at IndoML 2026 (80% leaderboard score + 20% organiser evaluation of novelty and architecture). Codabench Phase 2 leaderboard: 8th, score 16.6113 (leaderboard name: **asymptoticchase**).
 
 | Phase 2 test set (3,178 clips) | Value |
 |---|---|
